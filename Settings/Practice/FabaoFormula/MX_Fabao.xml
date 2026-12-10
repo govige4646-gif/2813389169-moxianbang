@@ -1,0 +1,19 @@
+﻿<FabaoFormulas><List>
+	<!-- 天地玄黄玲珑塔 -->
+	<Fabao Name="MiBaoFormula_MX_CaiShi">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_MXFlower</ItemName>
+		<Level>1</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	<!-- 青竹蜂云剑 -->
+	<Fabao Name="MiBaoFormula_QingYuanJia">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_QingYuanJian</ItemName>
+		<Level>1</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+
+</List></FabaoFormulas>

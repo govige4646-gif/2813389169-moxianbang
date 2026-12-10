@@ -1,0 +1,210 @@
+﻿<Esotericas><List>
+	<!--<Esoterica Name="DanFang_TongYong">
+		<DisplayName>真丹要略</DisplayName>
+		<Desc>记录修行界常见丹药炼制方法的著作。</Desc>
+		<Element>Jin</Element>
+		<Exp>123</Exp>
+		<EffectDesc>[size=10][color=#D06508]各种强大的功能[/color][/size]</EffectDesc>
+		<Skills>
+			<li>TSkillSkill</li>
+		</Skills>
+		<Dans>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife4</li>
+		</Dans>
+		<Places>
+			<li>Place_KunLun1</li>
+		</Places>
+		<Secrets>
+			<li>4</li>
+		</Secrets>
+		<Flags></Flags>
+		<Modifier>Dissatisfaction</Modifier>	
+	</Esoterica> -->
+	<Esoterica Name="MX_Fire_Esoterica">
+		<DisplayName>太清神雷</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>太清道德天尊所传雷法</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：太清神雷[/color][/size]</EffectDesc>
+		<Skills>
+			<li>FightSkill_WuSe</li>
+		</Skills>
+	</Esoterica> 
+
+	<Esoterica Name="MXB_HeiMo_Esoterica">
+		<DisplayName>上清神雷</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>可以释放频率极高的上清神雷。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：上清神雷[/color][/size]</EffectDesc>
+		<Skills>
+			<li>MXB_HeiMo</li>
+		</Skills>
+	</Esoterica> 
+
+	<Esoterica Name="MX_Feng_Esoterica">
+		<DisplayName>玉清神雷</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>可以释放频率极高的玉清神雷。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：玉清神雷[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Feng</li>
+		</Skills>
+	</Esoterica> 
+
+	<Esoterica Name="MX_Sheild_Esoterica">
+		<DisplayName>盘古真身</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>化身盘古 万劫不灭</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：盘古真身[/color][/size]</EffectDesc>
+		<Skills>
+			<li>MX_Sheild</li>
+		</Skills>
+	</Esoterica> 
+
+	<Esoterica Name="MX_An_Esoterica">
+		<DisplayName>诛仙剑气</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>可以释放频率极高的诛仙剑气。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：诛仙剑气[/color][/size]</EffectDesc>
+		<Skills>
+			<li>An</li>
+		</Skills>
+	</Esoterica> 
+
+
+	<Esoterica Name="MX_Thunder_Esoterica">
+		<DisplayName>上清神雷</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>可以释放频率极高的上清神雷。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：上清神雷[/color][/size]</EffectDesc>
+		<Skills>
+			<li>Thunder</li>
+		</Skills>
+	</Esoterica> 
+
+	<Esoterica Name="MX_FightSkill_Zhen_ZhenShield_my_Esoterica">
+		<DisplayName>五行轮转</DisplayName>
+		<Icon>res/Sprs/ui/icon_feijianzengqiang01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc> “五行轮转 生生不息”，无视护盾，削弱敌人最大灵气值，回复自身灵力。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：五行轮转[/color][/size]</EffectDesc>
+		<Skills>
+			<li>FightSkill_Zhen_ZhenShield_my</li>
+		</Skills>
+	</Esoterica> 
+
+
+	<Esoterica Name="MX_FightSkill_Zhen_ZhuXian1_Esoterica">
+		<DisplayName>诛仙剑阵</DisplayName>
+		<Icon>res/Sprs/ui/icon_feijianzengqiang01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>“ 非铜非铁亦非钢，曾在须弥山下藏。不用阴阳颠倒炼，岂无水火淬锋芒？诛仙利、戮仙亡，陷仙四处起红光。绝仙变化无穷妙，大罗神仙血染裳。”，诸天第一杀阵，无视护盾，削弱敌人最大灵气值，回复自身灵力。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：诛仙剑阵[/color][/size]</EffectDesc>
+		<Skills>
+			<li>FightSkill_Zhen_ZhuXian1</li>
+		</Skills>
+	</Esoterica> 
+
+
+	<Esoterica Name="MX_Health_Skill_Esoterica">
+		<DisplayName>斡旋造化</DisplayName>
+		<Icon>res/Sprs/ui/icon_feijianzengqiang01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc> “天地为炉兮,造化为工;阴阳为炭兮,万物为铜。”</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：斡旋造化[/color][/size]</EffectDesc>
+		<Skills>
+			<li>MX_Health</li>
+		</Skills>
+	</Esoterica> 
+
+
+	<Esoterica Name="MX_CaiShi_Esoterica">
+		<DisplayName>秘宝：天地玄黄玲珑塔</DisplayName>
+		<Hide>3</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>记录秘宝：天地玄黄玲珑塔炼制方法。</Desc>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得 秘宝：天地玄黄玲珑塔[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>MiBaoFormula_MX_CaiShi</li>
+		</Fabaos>
+	</Esoterica> 
+
+	<Esoterica Name="MX_FightSkill_YanLei_Esoterica">
+		<DisplayName>重炼天地</DisplayName>
+		<Icon>res/Sprs/ui/icon_feijianzengqiang01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>混沌破碎 重炼天地</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得秘术：重炼天地[/color][/size]</EffectDesc>
+		<Skills>
+			<li>FightSkill_YanLei</li>
+		</Skills>
+	</Esoterica> 
+
+	<Esoterica Name="MX_QingYuanJian_Esoterica">
+		<DisplayName>秘宝：青竹蜂云剑</DisplayName>
+		<Hide>3</Hide>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>记录秘宝：青竹蜂云剑的炼制方法。</Desc>
+		<Element>Mu</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#FF1CAE]习得 秘宝：青竹蜂云剑[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>MiBaoFormula_QingYuanJia</li>
+		</Fabaos>
+	</Esoterica> 
+
+</List></Esotericas>

@@ -1,0 +1,230 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Fire_Sword" Parent="WeaponBase">
+		<ThingName>诛仙剑</ThingName>
+		<ClassName>MX_Lua_Item_Fire_Sword</ClassName>
+		<TexPath>equip/MXB.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#FF1CAE]   非铜非铁亦非钢，曾在须弥山下藏。不用阴阳颠倒炼，岂无水火淬锋芒？诛仙利、戮仙亡，陷仙四处起红光。绝仙变化无穷妙，大罗神仙血染裳。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<ArtDesc></ArtDesc>
+				<CostStuffCount>5</CostStuffCount>
+				<CostItems>
+						<Item name = "Item_Wood" count = "1"/>
+				</CostItems>
+			</BeMade> 		
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_Fire</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="An_Sword" Parent="WeaponBase">
+		<ThingName>陷仙剑</ThingName>
+		<TexPath>equip/MXB2.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#7F00FF]   非铜非铁亦非钢，曾在须弥山下藏。不用阴阳颠倒炼，岂无水火淬锋芒？诛仙利、戮仙亡，陷仙四处起红光。绝仙变化无穷妙，大罗神仙血染裳。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_An</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+
+	<ThingDef Type="Item" Name="Feng_Sword" Parent="WeaponBase">
+		<ThingName>戮仙剑</ThingName>
+		<TexPath>equip/MXB3.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#00FF00]   非铜非铁亦非钢，曾在须弥山下藏。不用阴阳颠倒炼，岂无水火淬锋芒？诛仙利、戮仙亡，陷仙四处起红光。绝仙变化无穷妙，大罗神仙血染裳。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_Feng</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Thunder_Sword" Parent="WeaponBase">
+		<ThingName>绝仙剑</ThingName>
+		<TexPath>equip/MXB1.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#4D4DFF]   非铜非铁亦非钢，曾在须弥山下藏。不用阴阳颠倒炼，岂无水火淬锋芒？诛仙利、戮仙亡，陷仙四处起红光。绝仙变化无穷妙，大罗神仙血染裳。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_Thunder</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+	<ThingDef Type="Item" Name="XUAN_Sword" Parent="WeaponBase">
+		<ThingName>伏羲剑</ThingName>
+		<TexPath>equip/MXB6.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#FFFF00]  昆吾山，其下多赤金，色如火。传说昔日黄帝伐蚩尤，陈兵於此地，掘深百丈，犹未及泉，惟见火光如星。地中多丹，炼石为铜，铜色青而利。泉色赤。山草木皆劲利，土亦刚而精。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_Health</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+	<ThingDef Type="Item" Name="NvWang_Sword" Parent="WeaponBase">
+		<ThingName>东皇钟</ThingName>
+		<TexPath>equip/MXB4.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#FFFF00]  钟声浩荡，宇宙煌煌，天地失色、乾坤动摇。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_Health</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="HeiMX_Sword" Parent="WeaponBase">
+		<ThingName>盘古幡</ThingName>
+		<TexPath>equip/MXB5.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#FF3300]  鸿蒙创世此为功，混沌衍生妙无穷。开天辟地造化现。盘古圣威势如虹。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_HeiMo</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+	<ThingDef Type="Item" Name="TJT_Sword" Parent="WeaponBase">
+		<ThingName>太极图</ThingName>
+		<TexPath>equip/TJT.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#FF3300]  有平定地水火风之威、转化阴阳五行之力、分理天道玄机之功、包罗大千万象之能。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<FabaoSuffix>剑</FabaoSuffix>
+			<PhysicalLables>
+				<li>Sharp</li>
+			</PhysicalLables>
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_HeiMo</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+
+	<!-- <ThingDef Type="Item" Name="HuoYu" Parent="WeaponBase">
+		<ThingName>[size=12][color=#FF1CAE]火凤之羽[/color][/size]</ThingName>
+		<ClassName>MX_Lua_Item_Fire_Sword</ClassName>
+		<TexPath>equip/MXB.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Rate>18</Rate>
+		<Beauty>150</Beauty>
+		<Desc>[size=12][color=#FF1CAE]   火凤之羽。[/color][/size]</Desc>
+		<Item Lable="Weapon">
+			<NotRandom>2</NotRandom>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<ArtDesc></ArtDesc>
+				<CostStuffCount>5</CostStuffCount>
+				<CostItems>
+						<Item name = "Item_Wood" count = "1"/>
+				</CostItems>
+			</BeMade> 		
+			<Equip>
+				<Damage>120</Damage>
+				<AttackSpeed>20</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AttackSkill>MXB_Fire</AttackSkill>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/Prop/Other/mod_fengyu01</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+	 -->
+
+</List></ThingDefs>

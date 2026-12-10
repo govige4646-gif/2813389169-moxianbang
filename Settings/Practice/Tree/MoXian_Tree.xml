@@ -1,0 +1,182 @@
+﻿<SkillTree><List>	
+	<Node Name="MXB_Fire" Gong="Gong_MX">
+		<Esoterica>MX_Fire_Esoterica</Esoterica>
+		<DisplayName>太清神雷</DisplayName>
+		<Icon>MX_Skill.png</Icon>
+		<Level>Qi</Level>
+		<Index>4</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	
+	<Node Name="MX_Sheild_Skill" Gong="Gong_MX">
+		<Esoterica>MX_Sheild_Esoterica</Esoterica>
+		<DisplayName>盘古真身</DisplayName>
+		<Icon>skill/MX_Skill_Sheild2.png</Icon>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="MX_QingYuanJian" Gong="Gong_MX">
+		<Esoterica>MX_QingYuanJian_Esoterica</Esoterica>
+		<DisplayName>秘宝：青竹蜂云剑</DisplayName>
+		<Level>Dan2</Level>
+		<Index>3</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+	</Node>
+
+	<Node Name="MX_CaiShi" Gong="Gong_MX">
+		<Esoterica>MX_CaiShi_Esoterica</Esoterica>
+		<DisplayName>秘宝：天地玄黄玲珑塔</DisplayName>
+		<Level>Dan2</Level>
+		<Index>5</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+	</Node>
+	<Node Name="MX_Health_Skill" Gong="Gong_MX">
+		<Esoterica>MX_Health_Skill_Esoterica</Esoterica>
+		<DisplayName>斡旋造化</DisplayName>
+		<Icon>skill/MX_Skill_Heal.png</Icon>
+		<Level>God</Level>
+		<Index>3</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="MX_FightSkill_YanLei" Gong="Gong_MX">
+		<Esoterica>MX_FightSkill_YanLei_Esoterica</Esoterica>
+		<DisplayName>重炼天地</DisplayName>
+		<Level>God</Level>
+		<Index>5</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="MX_FightSkill_Zhen_ZhenShield_my" Gong="Gong_MX">
+		<Esoterica>MX_FightSkill_Zhen_ZhenShield_my_Esoterica</Esoterica>
+		<DisplayName>五行轮转</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+
+	
+
+	<Node Name="MX_FightSkill_Zhen_ZhuXian1" Gong="Gong_MX">
+		<Esoterica>MX_FightSkill_Zhen_ZhuXian1_Esoterica</Esoterica>
+		<DisplayName>诛仙剑阵</DisplayName>
+		<Level>God2</Level>
+		<Index>5</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+	
+</List></SkillTree> 

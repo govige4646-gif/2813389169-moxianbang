@@ -1,0 +1,10 @@
+﻿<Experiences><List>
+	<Experience Name="ExperiencesMX_1" Group="G1">
+		<DisplayName>三清玉箓</DisplayName>
+		<Desc>被三清道祖选中的天命之人\n\n\n[size=10]解锁功法：[color=#D06508]《三清玉箓》[/color]\n道生一，一生二，二生三，三生万物。[/size]</Desc>
+		<Point>0</Point>
+		<Gongs>
+			<li>Gong_MX</li>
+		</Gongs>
+	</Experience>
+</List></Experiences>

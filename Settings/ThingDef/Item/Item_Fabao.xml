@@ -1,0 +1,114 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_MiBao_MXFlower" Parent="MiBaoBase">
+		<ThingName>天地玄黄玲珑塔</ThingName>
+		<TexPath>MX_Skill.png</TexPath>	
+		<FabaoTexPath>MX_Skill.png</FabaoTexPath>
+		<Desc>万法不侵 万劫不灭</Desc>
+		<Rate>20</Rate>
+		<ElementKind>None</ElementKind>
+		<Item Kind="Equipment">
+			<PhysicalLables>
+				<li>GreatThing_Knock</li>
+				<li>GreatThing_Rot</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Ling_JinLian</li>
+			</PhysicalLables>
+			<BeMade>
+				<!-- <CostItems>
+					<Item name = "Item_ShuiEssence" count = "1"/>
+					<Item name = "Item_BossLong_Lin" count = "100"/>
+				</CostItems> -->
+			</BeMade> 
+			<Equip>
+				<!-- <ModPath>Mod/Prop/Weapon/weapon_jian11</ModPath> -->
+				<!-- <ModPath>Mod/Prop/Other/mod_fengyu01</ModPath> -->
+				<!--<ToolModifier>Modifier_Item_MX_QingYuanJian</ToolModifier> -->
+			</Equip>
+			
+			<Fabao>
+			    <ActiveCondition>
+				<!--  <Condition eventid = "UseNpcJing" des = "携带宝物消耗10W精元" needcount = "100000" /> -->
+				</ActiveCondition>
+				<SpecialAbility>
+				     <Ability Kind="CantAttack" Desc="环绕周身不会主动进攻，专注防御。"/>
+				     <Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Wuqileifu" Desc="术法技能提高10"/>
+				     <Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Longxinyinyanggui" Desc="护体技能提高10"/>
+				     <Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Yuanshenxinjian" Desc="御剑技能提高10"/>
+				     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+				     <Ability Kind="HitAddRecovery" fParam1="100"  Desc="造成伤害会补充为法宝自身的灵气。"/>
+				     <Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoLingRecoverAddP" fParam2="100" nParam1="1" Desc="从根本上提高自身法宝灵气恢复100%。"/>
+				</SpecialAbility>
+			</Fabao>
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+		</Element>
+	</ThingDef>
+
+
+	<ThingDef Type="Item" Name="Item_MiBao_QingYuanJian" Parent="MiBaoBase">
+		<ThingName>[size=12][color=#00FF00]青竹蜂云剑[/color][/size]</ThingName>
+		<TexPath>QingYuan.png</TexPath>	
+		<FabaoTexPath>QingYuan.png</FabaoTexPath>
+		<Desc>韩立的本命法宝,青竹蜂云剑为木属性成套炼制的飞剑法宝，七十二把一套。</Desc>
+		<Rate>20</Rate>
+		<ElementKind>Mu</ElementKind>
+		<Item Kind="Equipment">
+			<PhysicalLables>
+				<li>GreatThing_Knock</li>
+				<li>GreatThing_Rot</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Ling_JinLian</li>
+			</PhysicalLables>
+			<BeMade>
+				<!-- <CostItems>
+					<Item name = "Item_ShuiEssence" count = "1"/>
+					<Item name = "Item_BossLong_Lin" count = "100"/>
+				</CostItems> -->
+				<Quality>1000</Quality>
+			</BeMade> 
+			<Equip>
+				<!-- <ModPath>Mod/Prop/Weapon/weapon_jian11</ModPath> -->
+				<ModPath>Mod/Prop/Weapon/weapon_jian11</ModPath>
+<!-- 				<ToolModifier>Modifier_Item_MX_QingYuanJian</ToolModifier> -->
+			</Equip>
+			<Fabao>
+			    <ActiveCondition>
+				   <!--  <Condition eventid = "UseNpcJing" des = "携带宝物消耗10W精元" needcount = "100000" /> -->
+				</ActiveCondition>
+				<SpecialAbility>
+				    <!--  <Ability Kind="CantAttack" Desc="环绕周身不会主动进攻，专注防御。"/> -->
+				     <Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Wuqileifu" Desc="【炼晶】：术法技能提高10"/>
+				     <Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Longxinyinyanggui" Desc="【庚精】：护体技能提高10"/>
+				     <Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Yuanshenxinjian" Desc="【种剑】：御剑技能提高10"/>
+				     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="【金雷竹】：以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+				   
+				     <Ability Kind="HitAddRecovery" fParam1="100"  Desc="【万年玄玉】：造成伤害的10000%会补充为法宝自身的灵气。"/>
+				     <!-- <Ability Kind="HitCountAddMirror" nParam1="72" fParam1="1" Desc="每攻击3次，产生1道剑光分化，持续3秒"/> -->
+				     <Ability Kind="LastLingCostPowerUp" nParam1="10000" fParam1="0.1" fParam2="10"  Desc="【斛纹精金】：每消耗10000点灵气，伤害提高10%，最高提高1000%。法宝补充灵气时重置。"/>
+				     <Ability Kind="DanCountAddPowerUp" fParam1="0.1" Desc="【琅铣云石】：每服用过一种丹药，威力提高10%。"/>
+				     <!-- <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1" Desc="每2次攻击会减少1秒技能CD。"/> -->
+				     <Ability Kind="HitSameFabaoAndEffect" nParam1="3" nParam2="1" Desc="【雷电法则】：每攻击同一个法宝3次，可使其失效，持续时间与其品阶有关。"/>
+				   
+				     
+				     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="【都天神雷】：与法宝拼斗时，造成1.5倍伤害。"/>
+				     <Ability Kind="HitCountAddMirror" nParam1="5" nParam2="5" fParam1="5" Desc="【无生剑海】：每次攻击，剑光齐出！。"/>
+				     
+				     <Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoPowerAddP" fParam2="10000" nParam1="1" Desc="【玄天剑灵】：从根本上提高自身法宝威力加成1000000%。"/> 
+			     	<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelResistanceAddV" fParam2="100" nParam1="1" Desc="【玄天剑灵】：从根本上提高自身法宝抗击退10000%。"/>
+			      <!-- 	<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoTurnSpeedAddP" fParam2="100" nParam1="1" Desc="从根本上提高自身法宝转弯速度10000%。"/> -->
+		     	 	<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoLingRecoverAddP" fParam2="100" nParam1="1" Desc="【玄天剑灵】：从根本上提高自身法宝灵气恢复10000%。"/>
+			      <!-- 	<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelDistanceAddV" fParam2="10" nParam1="1" Desc="【玄天剑灵】：从根本上提高自身法宝击退距离1000%。"/> -->
+			       	<!-- <Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoFlySpeedAddP" fParam2="100" nParam1="1" Desc="从根本上提高自身法宝飞行速度10000%。"/>
+ -->
+				</SpecialAbility>
+			</Fabao>
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+		</Element>
+	</ThingDef>
+
+	
+
+</List></ThingDefs>

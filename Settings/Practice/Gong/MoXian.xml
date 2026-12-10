@@ -1,0 +1,74 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_MX">   <!--基础模板 -->
+		<DisplayName>三清玉箓</DisplayName>
+		<Desc>三清道祖所传道统，有别于其他普通道门功法，记载着太古失传神通！</Desc>
+		<SelectDesc>是否接受传承？</SelectDesc>
+		<FiveBaseNeed>1, 1, 1, 1, 1</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>jiangdao</li>
+			<li>ciqi</li>
+			<li>guanding</li>
+		</Skill>
+		<Hide>2</Hide><!--0是直接出现在列表   1是隐藏显示学习-会被敌人随机 2是隐藏显示学习-不会被敌人随机到 3 隐藏不显示学习-不会被敌人随机到  -->
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>三清传人</DisplayName>
+				<Desc></Desc>
+				<Value>1000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>初窥天道</DisplayName>
+						<Desc></Desc>
+						<CostTime>10</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>MX_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>太清境</DisplayName>
+				<Desc></Desc>
+				<Value>10000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>大赤天主</DisplayName>
+						<Desc></Desc>
+						<AddModifier>MX_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+			
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>上清境</DisplayName>
+				<Desc></Desc>
+				<Value>20000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>禹余天主</DisplayName>
+						<Desc></Desc>
+						<AddModifier>MX_Thunder2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			
+			<Stage Name="Stage4" Level="12">
+				<DisplayName>玉清境</DisplayName>
+				<Desc></Desc>
+				<Value>50000</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>清微天主</DisplayName>
+						<Desc></Desc>
+						<ThunderValue>520000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>MX_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

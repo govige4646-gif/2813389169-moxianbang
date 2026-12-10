@@ -1,0 +1,251 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_MX_Clothes2" Parent="ClothesBase">
+		<ThingName>玄天灵铠</ThingName>
+		<TexPath>Clothes2.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Desc>上古遗留下来的强大铠甲，散发着耀眼的五色神光。\n </Desc>
+		<Rate>15</Rate>
+		<Beauty>15</Beauty>
+		<MaxHitPoints>300</MaxHitPoints>
+		<Flammability>
+			<Flammability>-1</Flammability>
+			<FlameSpawnThingDef></FlameSpawnThingDef>
+			<FlameSpawnChance>0</FlameSpawnChance>
+			<BurningPoint>1000</BurningPoint>
+		</Flammability>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<BeMade>
+				<WorkToMake>1</WorkToMake>
+				<Quality>1000</Quality>
+				<ArtDesc></ArtDesc>
+				<!-- <StuffCategories>
+					<Stuff name = "SPStuffCategories"/>
+				</StuffCategories>
+				<CostStuffCount>1</CostStuffCount> -->
+			</BeMade> 	
+			<Equip>
+				<NeedSex>Male</NeedSex>
+				<ModelID>10</ModelID>
+				<TemperatureMaxAdd>2500</TemperatureMaxAdd>
+				<TemperatureMinAdd>-200</TemperatureMinAdd>
+				<ToolModifier>Modifier_Item_MX_Clothes2</ToolModifier>
+			</Equip> 
+			<Rot>
+				<RotSpeed>0</RotSpeed>
+				<DaysToRotStart>0</DaysToRotStart>
+				<TempMin>0</TempMin>
+				<LingMax>0</LingMax>
+			</Rot>		
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MX_Trousers2" Parent="TrousersBase">
+	<ThingName>玄天灵靴</ThingName>
+	<TexPath>Trousers2.png</TexPath>
+	<MaxStack>1</MaxStack>
+	<Desc>上古遗留下来的强大灵靴，散发着耀眼的五色神光。\n </Desc>
+	<Rate>15</Rate>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>300</MaxHitPoints>
+	<Flammability>
+		<Flammability>-1</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+		<BurningPoint>1000</BurningPoint>
+	</Flammability>
+	<Item Lable="Trousers">
+		<NotRandom>1</NotRandom>
+		<BeMade>
+			<WorkToMake>1</WorkToMake>
+			<Quality>1000</Quality>
+			<ArtDesc></ArtDesc>
+			<!-- <StuffCategories>
+				<Stuff name = "SPStuffCategories"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount> -->
+		</BeMade> 	
+		<Equip>
+			<NeedSex>Male</NeedSex>
+			<ModelID>10</ModelID>
+			<TemperatureMaxAdd>2500</TemperatureMaxAdd>
+			<TemperatureMinAdd>-100</TemperatureMinAdd>
+			<ToolModifier>Modifier_Item_MX_Trousers2</ToolModifier>
+		</Equip> 
+		<Rot>
+			<RotSpeed>0</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>		
+	</Item>
+	</ThingDef>
+
+
+	<ThingDef Type="Item" Name="Item_MX_Clothes3" Parent="ClothesBase">
+		<ThingName>火凤灵铠</ThingName>
+		<TexPath>Clothes3.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Desc>[color=#FF4500]上古神兽火凤所留之羽铸成的灵铠，散发着耀眼夺目的火焰。\n [/color]</Desc>
+		<Rate>15</Rate>
+		<Beauty>15</Beauty>
+		<MaxHitPoints>300</MaxHitPoints>
+		<Flammability>
+			<Flammability>-1</Flammability>
+			<FlameSpawnThingDef></FlameSpawnThingDef>
+			<FlameSpawnChance>0</FlameSpawnChance>
+			<BurningPoint>10</BurningPoint>
+		</Flammability>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<BeMade>
+				<WorkToMake>1</WorkToMake>
+				<Quality>100</Quality>
+				<ArtDesc></ArtDesc>
+				<!-- <StuffCategories>
+					<Stuff name = "SPStuffCategories"/>
+				</StuffCategories>
+				<CostStuffCount>1</CostStuffCount> -->
+			</BeMade> 	
+			<Equip>
+				<!-- <NeedSex>Female</NeedSex> -->
+				<ModelID>8</ModelID>
+				<TemperatureMaxAdd>2500</TemperatureMaxAdd>
+				<TemperatureMinAdd>-200</TemperatureMinAdd>
+				<ToolModifier>Modifier_Item_MX_Clothes3</ToolModifier>
+			</Equip> 
+			<Rot>
+				<RotSpeed>0</RotSpeed>
+				<DaysToRotStart>0</DaysToRotStart>
+				<TempMin>0</TempMin>
+				<LingMax>0</LingMax>
+			</Rot>		
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MX_Trousers3" Parent="TrousersBase">
+	<ThingName>火凤灵靴</ThingName>
+	<TexPath>Trousers3.png</TexPath>
+	<MaxStack>1</MaxStack>
+	<Desc>[color=#FF4500]上古神兽火凤所留之羽铸成的灵靴，散发着耀眼夺目的火焰。\n [/color] </Desc>
+	<Rate>15</Rate>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>300</MaxHitPoints>
+	<Flammability>
+		<Flammability>-1</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+		<BurningPoint>1000</BurningPoint>
+	</Flammability>
+	<Item Lable="Trousers">
+		<NotRandom>1</NotRandom>
+		<BeMade>
+			<WorkToMake>1</WorkToMake>
+			<Quality>1000</Quality>
+			<ArtDesc></ArtDesc>
+			<!-- <StuffCategories>
+				<Stuff name = "SPStuffCategories"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount> -->
+		</BeMade> 	
+		<Equip>
+			<!-- <NeedSex>Male</NeedSex> -->
+			<ModelID>10</ModelID>
+			<TemperatureMaxAdd>2500</TemperatureMaxAdd>
+			<TemperatureMinAdd>-100</TemperatureMinAdd>
+			<ToolModifier>Modifier_Item_MX_Trousers3</ToolModifier>
+		</Equip> 
+		<Rot>
+			<RotSpeed>0</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>		
+	</Item>
+	</ThingDef>
+
+
+	<ThingDef Type="Item" Name="Item_MX_Clothes4" Parent="ClothesBase">
+		<ThingName>冰龙灵铠</ThingName>
+		<TexPath>Clothes4.png</TexPath>
+		<MaxStack>1</MaxStack>
+		<Desc>[color=#87CEFF]上古神兽冰龙所留之鳞铸成的灵铠，散发着耀强大的水系灵力。\n [/color]</Desc>
+		<Rate>15</Rate>
+		<Beauty>15</Beauty>
+		<MaxHitPoints>300</MaxHitPoints>
+		<Flammability>
+			<Flammability>-1</Flammability>
+			<FlameSpawnThingDef></FlameSpawnThingDef>
+			<FlameSpawnChance>0</FlameSpawnChance>
+			<BurningPoint>10</BurningPoint>
+		</Flammability>
+		<Item Lable="Clothes">
+			<NotRandom>1</NotRandom>
+			<BeMade>
+				<WorkToMake>1</WorkToMake>
+				<Quality>100</Quality>
+				<ArtDesc></ArtDesc>
+				<!-- <StuffCategories>
+					<Stuff name = "SPStuffCategories"/>
+				</StuffCategories>
+				<CostStuffCount>1</CostStuffCount> -->
+			</BeMade> 	
+			<Equip>
+				<!-- <NeedSex>Female</NeedSex> -->
+				<ModelID>8</ModelID>
+				<TemperatureMaxAdd>2500</TemperatureMaxAdd>
+				<TemperatureMinAdd>-200</TemperatureMinAdd>
+				<ToolModifier>Modifier_Item_MX_Clothes4</ToolModifier>
+			</Equip> 
+			<Rot>
+				<RotSpeed>0</RotSpeed>
+				<DaysToRotStart>0</DaysToRotStart>
+				<TempMin>0</TempMin>
+				<LingMax>0</LingMax>
+			</Rot>		
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MX_Trousers4" Parent="TrousersBase">
+	<ThingName>冰龙灵靴</ThingName>
+	<TexPath>Trousers4.png</TexPath>
+	<MaxStack>1</MaxStack>
+	<Desc>[color=#87CEFF]上古神兽冰龙所留之鳞铸成的灵靴，散发着耀强大的水系灵力。\n [/color]</Desc>
+	<Rate>15</Rate>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>300</MaxHitPoints>
+	<Flammability>
+		<Flammability>-1</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+		<BurningPoint>1000</BurningPoint>
+	</Flammability>
+	<Item Lable="Trousers">
+		<NotRandom>1</NotRandom>
+		<BeMade>
+			<WorkToMake>1</WorkToMake>
+			<Quality>1000</Quality>
+			<ArtDesc></ArtDesc>
+			<!-- <StuffCategories>
+				<Stuff name = "SPStuffCategories"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount> -->
+		</BeMade> 	
+		<Equip>
+			<!-- <NeedSex>Male</NeedSex> -->
+			<ModelID>10</ModelID>
+			<TemperatureMaxAdd>2500</TemperatureMaxAdd>
+			<TemperatureMinAdd>-100</TemperatureMinAdd>
+			<ToolModifier>Modifier_Item_MX_Trousers4</ToolModifier>
+		</Equip> 
+		<Rot>
+			<RotSpeed>0</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>		
+	</Item>
+	</ThingDef>
+
+
+</List></ThingDefs>

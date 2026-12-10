@@ -1,0 +1,277 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="Modifier_Item_MX_Clothes1" Type="Normal">
+		<DisplayName>神</DisplayName>	
+		<Desc>[color=#FF1CAE]天道之力。[/color]\n[color=#D2691E]增加术法等级1[/color]\n[color=#228B22]增加御器等级1[/color]\n[color=#4169E1]增加护体等级1\n[/color][color=#CCFFFF]增加基础心镜值150[/color]\n[color=#FFFFCC]增加法宝栏个数5[/color]\n[color=#66CC99]增加白发效果[/color]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fabao" LevelOver="1"/>
+			<li Name="FightSkill" LevelOver="1"/>
+			<li Name="Barrier" LevelOver="1"/>
+		</Skills>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="150"/>
+			<li Name="NpcFight_FabaoNum" AddP="5"/>
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_WHITEHAIR</li>
+			<!-- <li>FLAG_PRACTICEDIE</li> -->
+		</SpecialFlags>
+		<EffectBind>
+			<li Path="Effect/System/Shield/JinShield" Bip="Root"/>
+			<!-- <li Path="Effect/System/Shield/ChaosShield"/> -->
+			<!-- <li Path="Effect/System/Shield/MuShield"/>
+			<li Path="Effect/System/Shield/ShuiShield"/>
+			<li Path="Effect/System/Shield/HuoShield"/>
+			<li Path="Effect/System/Shield/TuShield"/>
+
+			Dummy001
+			Bip001 Spine1
+			Bip001 Pelvis
+ -->
+ 	
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="Modifier_Item_MX_Trousers1" Type="Normal">
+		<DisplayName>仙</DisplayName>	
+		<Desc>[color=#FF0000]天道之力。[/color]\n[color=#B8860B]根基深厚，灵气深不可测。[/color]\n[color=#2F4F4F]铜躯铁干，极擅护体之术。[/color]\n[color=#191970]御器如雷，威力惊世骇俗。[/color]\n[color=#696969]御器之法华丽无双。[/color]\n[color=#FFD700]术法威力天下无双。[/color]\n</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<!-- <Skills>
+			<li Name="Fabao" LevelOver="10"/>
+			<li Name="FightSkill" LevelOver="10"/>
+			<li Name="Barrier" LevelOver="10"/>
+		</Skills> -->
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="200"/>
+			<li Name="NpcFight_FabaoNum" AddP="0.5"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/> 
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_ADDTIONFLY</li>
+		</SpecialFlags>
+		<EffectBind>
+			<!-- <li Path="Effect/System/Shield/ChaosShield"/> -->
+			<li Path="Effect/System/Shield/LightningShield"/>
+			<li Path="Effect/System/Shield/ArcaneShield"/>
+		</EffectBind>
+	</Modifier>
+
+
+	<Modifier Name="Modifier_Item_MX_Clothes2" Type="Normal">
+		<DisplayName>玄</DisplayName>	
+		<Desc>[color=#FF1CAE]上古遗留下来的强大铠甲，散发着耀眼的五色神光。[/color]\n[color=#D2691E]增加术法等级1[/color]\n[color=#228B22]增加御器等级1[/color]\n[color=#4169E1]增加护体等级1\n[/color][color=#CCFFFF]增加基础心镜值150[/color]\n[color=#FFFFCC]增加法宝栏个数5[/color]\n[color=#66CC99]增加白发效果[/color]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fabao" LevelOver="1"/>
+			<li Name="FightSkill" LevelOver="1"/>
+			<li Name="Barrier" LevelOver="1"/>
+		</Skills>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="150"/>
+			<li Name="NpcFight_FabaoNum" AddP="5"/>
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_WHITEHAIR</li>
+			<!-- <li>FLAG_PRACTICEDIE</li> -->
+		</SpecialFlags>
+		<EffectBind>
+			<!-- <li Path="Effect/System/Shield/ChaosShield"/> -->
+			<!-- <li Path="Effect/System/Shield/JinShield"/> -->
+			<li Path="Effect/System/Shield/MuShield" Bip="Root"/>
+			<li Path="Effect/System/Shield/ShuiShield" Bip="Root"/>
+			<li Path="Effect/System/Shield/HuoShield" Bip="Root"/>
+			<!-- <li Path="Effect/System/Shield/TuShield"/> -->
+
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="Modifier_Item_MX_Trousers2" Type="Normal">
+		<DisplayName>天</DisplayName>	
+		<Desc>[color=#FF0000]上古遗留下来的强大灵靴，散发着耀眼的五色神光。[/color]\n[color=#B8860B]根基深厚，灵气深不可测。[/color]\n[color=#2F4F4F]铜躯铁干，极擅护体之术。[/color]\n[color=#191970]御器如雷，威力惊世骇俗。[/color]\n[color=#696969]御器之法华丽无双。[/color]\n[color=#FFD700]术法威力天下无双。[/color]\n</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<!-- <Skills>
+			<li Name="Fabao" LevelOver="10"/>
+			<li Name="FightSkill" LevelOver="10"/>
+			<li Name="Barrier" LevelOver="10"/>
+		</Skills> -->
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="200"/>
+			<!-- <li Name="NpcFight_FabaoNum" AddP="0.5"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2"/> -->
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/> 
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_ADDTIONFLY</li>
+		</SpecialFlags>
+		<EffectBind>
+			<!-- <li Path="Effect/System/Shield/ChaosShield"/> -->
+			<!-- <li Path="Effect/System/Shield/LightningShield"/> -->
+			<li Path="Effect/System/Shield/SmoothShield2" Bip="Root"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="Modifier_Item_MX_Clothes3" Type="Normal">
+		<DisplayName>凤</DisplayName>	
+		<Desc>[color=#FF4500]上古神兽火凤所留之羽铸成的灵铠，散发着耀眼夺目的火焰。强大的火焰灵力使得佩戴者完全免疫任何火属性伤害，并且无欲无求。[/color]\n[color=#D2691E]增加术法等级1[/color]\n[color=#228B22]增加御器等级1[/color]\n[color=#4169E1]增加护体等级1\n[/color][color=#CCFFFF]增加基础心镜值150[/color]\n[color=#FFFFCC]增加法宝栏个数5[/color]\n[color=#66CC99]增加白发效果[/color]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fabao" LevelOver="1"/>
+			<li Name="FightSkill" LevelOver="1"/>
+			<li Name="Barrier" LevelOver="1"/>
+		</Skills>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="150"/>
+			<li Name="NpcFight_FabaoNum" AddP="5"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="100"/>
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_WHITEHAIR</li>
+			<!-- <li>FLAG_PRACTICEDIE</li> -->
+			
+			<li>FLAG_NONEED</li>
+			<li>FLAG_CANTBEMAGIC</li>
+		</SpecialFlags>
+		<EffectBind>
+			<!-- 
+			Dummy001
+			Bip001 Spine1
+			Bip001 Pelvis
+ -->
+ 		<li Path="Effect/System/Shield/HuoShield" Bip="Bip001 Pelvis"/>
+		<li Path="Effect/A/Prefabs/Aura/SpinningAura/SpinningFire" Bip="Dummy001"/>
+		<li Path="Effect/gsq/Prefab/feng/fx_bossfenghuang_huofeng02 Bip001 Spine" Bip="Bip001 Spine1"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="Modifier_Item_MX_Trousers3" Type="Normal">
+		<DisplayName>凰</DisplayName>	
+		<Desc>[color=#FF0000]上古神兽火凤所留之羽铸成的灵靴，散发着耀眼夺目的火焰。强大的火焰灵力使得佩戴者浮空[/color]\n[color=#B8860B]根基深厚，灵气深不可测。[/color]\n[color=#2F4F4F]铜躯铁干，极擅护体之术。[/color]\n[color=#191970]御器如雷，威力惊世骇俗。[/color]\n[color=#696969]御器之法华丽无双。[/color]\n[color=#FFD700]术法威力天下无双。[/color]\n</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<!-- <Skills>
+			<li Name="Fabao" LevelOver="10"/>
+			<li Name="FightSkill" LevelOver="10"/>
+			<li Name="Barrier" LevelOver="10"/>
+		</Skills> -->
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="200"/>
+			<!-- <li Name="NpcFight_FabaoNum" AddP="0.5"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2"/> -->
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/> 
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_ADDTIONFLY</li>
+			<li>FLAG_FLYGAWALY</li>
+		</SpecialFlags>
+		<EffectBind>
+			<!-- <li Path="Effect/System/Shield/ChaosShield"/> -->
+			<!-- <li Path="Effect/System/Shield/LightningShield"/> -->
+			<!-- <li Path="Effect/System/Shield/SmoothShield2" Bip="Root"/> -->
+		</EffectBind>
+	</Modifier>
+
+
+	<Modifier Name="Modifier_Item_MX_Clothes4" Type="Normal">
+		<DisplayName>冰</DisplayName>	
+		<Desc>[color=#4169E1]上古神兽冰龙所留之鳞铸成的灵铠，散发着耀强大的水系灵力。使得佩戴者完全免疫任何水属性伤害，并且无欲无求。[/color]\n[color=#D2691E]增加术法等级1[/color]\n[color=#228B22]增加御器等级1[/color]\n[color=#4169E1]增加护体等级1\n[/color][color=#CCFFFF]增加基础心镜值150[/color]\n[color=#FFFFCC]增加法宝栏个数5[/color]\n[color=#66CC99]增加白发效果[/color]</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fabao" LevelOver="1"/>
+			<li Name="FightSkill" LevelOver="1"/>
+			<li Name="Barrier" LevelOver="1"/>
+		</Skills>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="150"/>
+			<li Name="NpcFight_FabaoNum" AddP="5"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="100"/>
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_WHITEHAIR</li>
+			<!-- <li>FLAG_PRACTICEDIE</li> -->
+			
+			<li>FLAG_NONEED</li>
+			<li>FLAG_CANTBEMAGIC</li>
+		</SpecialFlags>
+		<EffectBind>
+			<!-- 
+			Dummy001
+			Bip001 Spine1
+			Bip001 Pelvis
+			-->
+			<!-- <li Path="Effect/gsq/Prefab/long/zhenlong/fx_long002_ZLlongtou  biped Head" Bip="Dummy001"/> -->
+			<li Path="Effect/gsq/Prefab/long/zhenlong/fx_long002_ZLbody" Bip="Bip001 Spine1"/>
+			<li Path="Effect/A/Prefabs/Aura/SpinningAura/SpinningWater" Bip="Dummy001"/>
+			<li Path="Effect/B/Prefabs/Magic aura(20)/Magic aura2 blue" Bip="Dummy001"/>
+
+
+			<!-- <li Path="Effect/System/YehuoSmoke"/> -->
+ 			<!-- <li Path="Effect/System/XinlingSmoke"/> -->
+ 			<!-- <li Path="Effect/gsq/Prefab/zhulong/FX_zhulong_daiji01" Bip="Bip001 Spine1"/> -->
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="Modifier_Item_MX_Trousers4" Type="Normal">
+		<DisplayName>龙</DisplayName>	
+		<Desc>[color=#4169E1]上古神兽冰龙所留之鳞铸成的灵靴，散发着耀强大的水系灵力，使得佩戴者浮空。[/color]\n[color=#B8860B]根基深厚，灵气深不可测。[/color]\n[color=#2F4F4F]铜躯铁干，极擅护体之术。[/color]\n[color=#191970]御器如雷，威力惊世骇俗。[/color]\n[color=#696969]御器之法华丽无双。[/color]\n[color=#FFD700]术法威力天下无双。[/color]\n</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<!-- <Skills>
+			<li Name="Fabao" LevelOver="10"/>
+			<li Name="FightSkill" LevelOver="10"/>
+			<li Name="Barrier" LevelOver="10"/>
+		</Skills> -->
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="1500000"/>
+			<li Name="NpcLingMaxValue" AddP="150"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="200"/>
+			<!-- <li Name="NpcFight_FabaoNum" AddP="0.5"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2"/> -->
+			<li Name="NpcFight_SpellPowerAddP" AddP="100"/> 
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_ADDTIONFLY</li>
+			<li>FLAG_FLYGAWALY</li>
+		</SpecialFlags>
+		<EffectBind>
+			<li Path="Effect/System/Shield/ShuiShield" Bip="Bip001 Pelvis"/>
+			<!-- <li Path="Effect/System/Shield/ChaosShield"/> -->
+			<!-- <li Path="Effect/System/Shield/LightningShield"/> -->
+			<!-- <li Path="Effect/System/Shield/SmoothShield2" Bip="Root"/> -->
+		</EffectBind>
+	</Modifier>
+
+</List></ModifierDefs>
